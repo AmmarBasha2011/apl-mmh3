@@ -1,0 +1,20 @@
+{
+  "name": "mmh3",
+  "package": "mmh3",
+  "version": "1.0.0",
+  "title": "مكتبة mmh3 للغة APL",
+  "description": "مكتبة mmh3 للغة APL. كلمات عربية للغة APL تلف حزمة mmh3.",
+  "entry": "mmh3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mmh3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mmh3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mmh3"
+}
